@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freeze-Dried Plasma (FDP)</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef5fb;
+    color: #18334d;
+}
+header {
+    background: #073763;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+nav {
+    background: #0b5394;
+    padding: 14px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+section {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 950px;
+    box-shadow: 0 3px 12px #ccd8e5;
+}
+h2 {
+    color: #07518a;
+}
+.card {
+    background: #e5f1fc;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+button {
+    background: #0879bd;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:hover {
+    background: #034b78;
+}
+input {
+    padding: 10px;
+    width: 100%;
+    max-width: 300px;
+    margin: 8px 0;
+}
+#result {
+    font-weight: bold;
+    color: #08743b;
+    margin-top: 15px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #073763;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>FREEZE-DRIED PLASMA (FDP)</h1>
+<p>Advanced Technology for Emergency Blood Loss Treatment</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#process">Process</a>
+<a href="#importance">Importance</a>
+<a href="#calculator">Simulator</a>
+</nav>
+
+<section id="about">
+<h2>1. What is Freeze-Dried Plasma?</h2>
+<p>
+Freeze-Dried Plasma is an advanced blood product
+prepared by removing water from plasma through
+a freeze-drying process.
+</p>
+<div class="card">
+<b>Main purpose:</b>
+<p>To provide plasma proteins and clotting factors
+during severe blood loss.</p>
+</div>
+</section>
+
+<section id="process">
+<h2>2. How Does FDP Work?</h2>
+
+<div class="card">
+<h3>Step 1: FDP Powder</h3>
+<p>Plasma is available in a dried form.</p>
+</div>
+
+<div class="card">
+<h3>Step 2: Add Sterile Diluent</h3>
+<p>The specified diluent quantity is selected
+according to the manufacturer's instructions.</p>
+</div>
+
+<div class="card">
+<h3>Step 3: Reconstitution</h3>
+<p>The powder dissolves to form liquid plasma.</p>
+</div>
+
+<div class="card">
+<h3>Step 4: Medical Use</h3>
+<p>Trained medical professionals administer
+the prepared plasma through an IV.</p>
+</div>
+
+</section>
+
+<section id="importance">
+<h2>3. Importance of FDP</h2>
+<div class="card">✔ Useful in battlefield emergencies.</div>
+<div class="card">✔ Easier transportation and storage.</div>
+<div class="card">✔ Supports blood clotting.</div>
+<div class="card">✔ Useful in remote areas.</div>
+<div class="card">✔ Helps medical teams respond to severe bleeding.</div>
+</section>
+
+<section>
+<h2>4. Advantages</h2>
+<ul>
+<li>Can be stored without refrigeration under approved conditions.</li>
+<li>Easy to transport.</li>
+<li>Useful during emergency situations.</li>
+<li>Provides important plasma clotting factors.</li>
+<li>Can improve access to plasma in remote locations.</li>
+</ul>
+</section>
+
+<section id="calculator">
+<h2>5. FDP Reconstitution Simulator</h2>
+<p>
+Enter the water volume specified on a hypothetical
+manufacturer's product label to see the educational
+reconstitution display.
+</p>
+-
+<label>Label-specified sterile diluent volume (mL):</label><br>
+<input type="number" id="water"
+placeholder="Enter label volume" min="0" step="any">
+
+<br>
+<button onclick="simulate()">Start Simulation</button>
+
+<div id="result"></div>
+</section>
+
+<section>
+<h2>6. Conclusion</h2>
+<p>
+Freeze-Dried Plasma is an important medical innovation.
+It helps make plasma easier to transport and store,
+supporting emergency treatment of patients suffering
+from severe blood loss.
+</p>
+</section>
+
+<footer>
+<p>College Mini Project | Freeze-Dried Plasma (FDP)</p>
+<p>Educational demonstration only</p>
+</footer>
+
+<script>
+function simulate() {
+    let volume = Number(document.getElementById("water").value);
+    let result = document.getElementById("result");
+
+    if (!Number.isFinite(volume) || volume <= 0) {
+        result.innerHTML =
+        "Please enter a valid positive volume.";
+        return;
+    }
+
+    result.innerHTML =
+    "Simulation: " + volume +
+    " mL is the label-specified diluent volume entered. " +
+    "Actual preparation must follow the specific product instructions.";
+}
+</script>
+
+</body>
+</html>
